@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Love Story ❤️</title>
+
+    <link rel="icon" type="image/png" href="assets/photos/2.jpeg">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Image -->
+<div class="image-background">
+    <img src="assets/photos/valentines-day-background_23-2151904260.avif" alt="Background">
+</div>
+
+
+    <!-- Cinematic Overlay -->
+    <div class="overlay"></div>
+
+
+    <!-- Music Player -->
+    <audio id="loveMusic" loop>
+        <source src="assets/Kenny Rogers - Through The Years  Aesthetic Lyrics.mp3" type="audio/mp3">
+    </audio>
+
+
+    <div class="music-control">
+
+        <button id="musicButton">
+            Play Music
+        </button>
+
+        <input type="range" id="volumeControl" min="0" max="1" step="0.01" value="0.5">
+
+    </div>
+
+
+
+    <!-- Navigation -->
+    <header>
+
+        <nav>
+
+            <h2 class="logo">
+                Our Story
+            </h2>
+
+
+            <ul>
+
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#timeline">Timeline</a>
+                </li>
+
+                <li>
+                    <a href="#messages">Messages</a>
+                </li>
+
+                <li>
+                    <a href="#gallery">Memories</a>
+                </li>
+
+                <li>
+                    <a href="#private">Private</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+
+
+    <!-- HERO SECTION -->
+
+    <section id="home" class="hero">
+
+
+        <div class="hero-content">
+
+
+            <h1>
+                Mommy ❤️ Daddy
+            </h1>
+
+
+            <p>
+                Every moment with you is my favorite memory.
+            </p>
+
+
+            <button id="startExperience">
+                Start Our Story
+            </button>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+
+    <!-- COUNTDOWN -->
+
+    <section class="countdown-section">
+
+
+        <h2>
+            Our Anniversary Countdown
+        </h2>
+
+
+        <div class="countdown">
+
+
+            <div>
+                <h3 id="days">
+                    0
+                </h3>
+                <span>
+                    Days
+                </span>
+            </div>
+
+
+
+            <div>
+                <h3 id="hours">
+                    0
+                </h3>
+                <span>
+                    Hours
+                </span>
+            </div>
+
+
+
+            <div>
+                <h3 id="minutes">
+                    0
+                </h3>
+                <span>
+                    Minutes
+                </span>
+            </div>
+
+
+
+            <div>
+                <h3 id="seconds">
+                    0
+                </h3>
+                <span>
+                    Seconds
+                </span>
+            </div>
+
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+
+
+    <!-- TIMELINE -->
+
+    <section id="timeline">
+
+        <h2>
+            Our Journey
+        </h2>
+
+
+        <div class="timeline-container">
+
+
+            <div class="timeline-card">
+
+                <img src="assets/photos/1meet.jpg" alt="First Meetup">
+
+                <h3>
+                    First Meetup
+                </h3>
+
+                <p>
+                    The day everything started.
+                </p>
+
+            </div>
+
+            <div class="timeline-card">
+
+                <img src="assets/photos/yes.jpg" alt="Love Letters">
+
+                <h3>
+                    The day you said Yes!
+                </h3>
+
+                <p>
+                    One question, one answer, a lifetime together.
+                </p>
+
+            </div>
+
+
+
+            <div class="timeline-card">
+
+                <img src="assets/photos/1stdat.jpg" alt="First Date">
+
+                <h3>
+                    First Date
+                </h3>
+
+                <p>
+                    Our first unforgettable date together.
+                </p>
+
+            </div>
+
+
+
+            <div class="timeline-card">
+
+                <img src="assets/photos/hill.jpg" alt="Today">
+
+                <h3>
+                    Our Today
+                </h3>
+
+                <p>
+                    Still creating memories together.
+                </p>
+
+            </div>
+
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+
+
+    <!-- OUR MESSAGES -->
+
+    <section id="messages">
+
+
+        <h2>
+            Our Messages
+        </h2>
+
+
+
+        <div class="messages-container">
+
+
+            <div class="message-card">
+
+
+                <img src="assets/photos/me.jpg">
+
+
+                <h3>
+                    Daddy
+                </h3>
+
+
+                <p>
+                    "Thank you for every moment."
+                </p>
+
+
+            </div>
+
+            <div class="message-card">
+
+
+                <img src="assets/photos/you.jpg">
+
+
+                <h3>
+                    Mommy
+                </h3>
+
+
+                <p>
+                    "You are my favorite person."
+                </p>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <!-- STORY VIEWER -->
+
+
+    <section id="stories">
+
+        <h2>
+            Our Stories
+        </h2>
+
+
+        <div class="story-container">
+
+
+            <img src="assets/photos/s1.jpg" class="story-image" data-story="0">
+
+
+            <img src="assets/photos/s2.jpg" class="story-image" data-story="1">
+
+
+            <img src="assets/photos/s3.jpg" class="story-image" data-story="2">
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <section id="video-memory">
+
+        <h2>
+            Our Video Memory
+        </h2>
+
+
+        <div class="video-card">
+
+            <video 
+controls 
+playsinline
+preload="metadata"
+poster="assets/vids.png">
+
+    <source src="assets/1v.mp4" type="video/mp4">
+
+    Your browser does not support video.
+
+</video>
+
+
+            <div class="video-info">
+
+                <h3>
+                    Our Special Moment ❤️
+                </h3>
+
+                <p>
+                    A memory that we will always remember.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+    <!-- MEMORY GALLERY -->
+
+
+    <section id="gallery">
+
+
+        <h2>
+            Memory Gallery
+        </h2>
+
+
+
+        <div class="gallery">
+
+
+            <img src="assets/photos/m1.jfif">
+
+            <img src="assets/photos/m2.jpg">
+
+            <img src="assets/photos/m3.jpg">
+
+
+        </div>
+
+
+    </section>
+
+    <section id="love-letter">
+
+        <h2>
+            Love Letters
+        </h2>
+
+
+        <div class="letter-box">
+
+            <p>
+
+                My love, thank you for every smile, every memory, and every moment we have shared together.
+                 You have brought so much happiness and meaning into my life, and you will always be my favorite chapter of my story. 
+                 I cherish everything we have built together and look forward to creating more beautiful memories with you.
+
+                <br><br>
+
+                Forever yours ❤️
+
+            </p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+    <!-- PRIVATE MEMORIES -->
+
+
+    <section id="private">
+
+
+        <h2>
+
+            Private Memories
+        </h2>
+
+
+
+        <div class="password-box">
+
+
+            <input type="password" id="memoryPassword" placeholder="Enter password">
+
+
+
+            <button id="unlockButton">
+                Unlock
+            </button>
+
+
+
+        </div>
+
+
+
+        <div id="privateGallery" class="hidden">
+
+
+            <h3>
+                Our Secret Memories ❤️
+            </h3>
+
+
+            <img src="assets/photos/1.jpeg">
+
+            <img src="assets/photos/2.jpeg">
+
+            <img src="assets/photos/3.jfif">
+            <img src="assets/photos/5.jpg">
+            <img src="assets/photos/6.jpg">
+            <img src="assets/photos/7.jpg">
+            <img src="assets/photos/8.jpg">
+            <img src="assets/photos/9.jpg">
+            <img src="assets/photos/11.jpg">
+            <img src="assets/photos/12.jpg">
+            <img src="assets/photos/13.jpg">
+            <img src="assets/photos/14.jpg">
+            <img src="assets/photos/15.jpg">
+            <img src="assets/photos/16.jpg">
+            <img src="assets/photos/17.jpg">
+            <img src="assets/photos/18.jpg">
+            <img src="assets/photos/19.jpg">
+            <img src="assets/photos/20.jpg">
+            <img src="assets/photos/21.jpg">
+            <img src="assets/photos/22.jpg">
+            <img src="assets/photos/23.jpg">
+            <img src="assets/photos/24.jpg">
+            <img src="assets/photos/25.jpg">
+            <img src="assets/photos/26.jpg">
+            <img src="assets/photos/27.jpg">
+            <img src="assets/photos/28.jpg">
+            <img src="assets/photos/29.jpg">
+            <img src="assets/photos/30.jpg">
+            <img src="assets/photos/31.jpg">
+            <img src="assets/photos/32.jpg">
+            <img src="assets/photos/33.jpg">
+            <img src="assets/photos/34.jpg">
+            <img src="assets/photos/35.jpg">
+            <img src="assets/photos/36.jpg">
+            <img src="assets/photos/37.jpg">
+            <img src="assets/photos/38.jpg">
+            <img src="assets/photos/39.jpg">
+            <img src="assets/photos/40.jpg">
+            <img src="assets/photos/41.jpg">
+            <img src="assets/photos/42.jpg">
+            <img src="assets/photos/43.jpg">
+            <img src="assets/photos/44.jpg">
+            <img src="assets/photos/45.jpg">
+            <img src="assets/photos/46.jpg">
+            <img src="assets/photos/47.jpg">
+            <img src="assets/photos/48.jpg">
+            <img src="assets/photos/49.jpg">
+
+
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+    <!-- WEATHER -->
+
+    <section id="weather">
+
+
+        <h2>
+            Live Weather
+        </h2>
+
+
+        <div id="weatherInfo">
+
+            Loading weather...
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <!-- NIGHT / RAIN MODE BUTTON -->
+
+
+    <div class="effects-control">
+
+
+        <button id="nightMode">
+            Night Mode
+        </button>
+
+
+        <button id="rainMode">
+            Rain Mode
+        </button>
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <!-- HEART PARTICLES HOLDER -->
+
+    <div id="heart-container"></div>
+
+
+
+    <!-- CONFETTI HOLDER -->
+
+    <div id="confetti-container"></div>
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
